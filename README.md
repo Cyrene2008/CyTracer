@@ -15,7 +15,7 @@ CyTracer 是一款纯离线的本地视频分析桌面工具。导入一个或�
 > [!CAUTION]
 > Made with ❤️ by [Cyrene2008](https://github.com/Cyrene2008)
 >
-> Powered by [Vue Fluent Widgets](https://fluent.cyrene.hk)
+> Powered by [Vue Fluent Widgets](https://fluent.xn--8hvv1o.cn)
 
 ## 主要功能
 
